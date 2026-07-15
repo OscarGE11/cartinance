@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cartinance-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: cartinance
+      POSTGRES_PASSWORD: cartinance
+      POSTGRES_DB: cartinance
+    volumes:
+      - cartinance_pg_data:/var/lib/postgresql/data
+
+volumes:
+  cartinance_pg_data:

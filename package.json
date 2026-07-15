@@ -1,0 +1,20 @@
+{
+  "name": "cartinance",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "db:generate": "pnpm --filter @cartinance/api db:generate",
+    "db:migrate": "pnpm --filter @cartinance/api db:migrate",
+    "db:migrate:prod": "pnpm --filter @cartinance/api db:migrate:prod"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
